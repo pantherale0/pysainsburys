@@ -23,7 +23,7 @@ jobs:
 
       - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d
 
-      - uses: j178/prek-action@v3.0.0
+      - uses: j178/prek-action@v3.1.2
         id: prek
         continue-on-error: true
 
